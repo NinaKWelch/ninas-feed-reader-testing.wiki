@@ -15,7 +15,6 @@ var allFeeds = [];
 
 ![](http://res.cloudinary.com/ninaw/image/upload/c_scale,h_450/v1532009301/feed_reader_1_qmxpfl.png)
 ![](http://res.cloudinary.com/ninaw/image/upload/c_scale,h_450/v1532009512/feed_reader_2_qudwkq.png)
-![](http://res.cloudinary.com/ninaw/image/upload/c_scale,h_450/v1532009513/feed_reader_3_lkpqxk.png)
 
 ***
 
@@ -63,9 +62,8 @@ B) **The menu** test suite
 1. Write a new test suite named `"The menu"`.
 
 ```
-        describe('The menu', function() {
-        });
-
+    describe('The menu', function() {
+    });
 ```
 
 2. Write a test that ensures the menu element is hidden by default. 
